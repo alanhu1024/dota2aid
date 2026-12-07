@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Spell Prism",
+    "gold": 5400,
+    "achievement": true,
+    "recipe": "Quickening Charm + Ultimate Orb + 600g Scroll"
+  },
+  {
+    "name": "Ballista",
+    "gold": 6500,
+    "achievement": true,
+    "recipe": "Enchanted Quiver + Dragon Lance + 1,800g Scroll"
+  },
+  {
+    "name": "Telescope",
+    "gold": 5500,
+    "achievement": true,
+    "recipe": "Keen Optic + Aether Lens + Ultimate Orb (0g Scroll)"
+  },
+  {
+    "name": "Minotaur Horn",
+    "gold": 3925,
+    "achievement": true,
+    "recipe": "Sange + Vanguard + Wind Lace (0g Scroll)"
+  },
+  {
+    "name": "Paladin Sword",
+    "gold": 4850,
+    "achievement": true,
+    "recipe": "Sange + Vampire Fangs + 1,000g Scroll"
+  },
+  {
+    "name": "Timeless Relic",
+    "gold": 4650,
+    "achievement": true,
+    "recipe": "Fairy's Trinket + Mystic Staff + 1,000g Scroll"
+  },
+  {
+    "name": "Force Boots",
+    "gold": 4800,
+    "achievement": true,
+    "recipe": "Boots of Speed + Force Staff + Aether Lens (0g Scroll)"
+  },
+  {
+    "name": "Wand of the Brine",
+    "gold": 5400,
+    "achievement": true,
+    "recipe": "Mystic Staff + Kaya + 600g Scroll"
+  },
+  {
+    "name": "Trickster Cloak",
+    "gold": 5925,
+    "achievement": true,
+    "recipe": "Solar Crest + Glimmer Cape + 1,200g Scroll"
+  },
+  {
+    "name": "Havoc Hammer",
+    "gold": 5300,
+    "achievement": true,
+    "recipe": "Reaver + Chasm Stone + Mithril Hammer (0g Scroll)"
+  },
+  {
+    "name": "Watcher's Gaze",
+    "gold": 5975,
+    "achievement": true,
+    "recipe": "Desolator + Helm of Iron Will + 1,500g Scroll"
+  },
+  {
+    "name": "Treads of Ermacor",
+    "gold": 5400,
+    "achievement": true,
+    "recipe": "Power Treads + Vambrace + 2,000g Scroll"
+  },
+  {
+    "name": "Slippers of the Abyss",
+    "gold": 5700,
+    "achievement": true,
+    "recipe": "Phase Boots + Mask of Madness + Talisman of Evasion + 1,150g Scroll"
+  },
+  {
+    "name": "Giant's Ring",
+    "gold": 5700,
+    "achievement": true,
+    "recipe": "Ring of Health + Reaver + Ogre Axe + 1,200g Scroll"
+  },
+  {
+    "name": "Elven Tunic",
+    "gold": 5500,
+    "achievement": true,
+    "recipe": "Pelt of the Old Wolf + Hyperstone + Talisman of Evasion + 500g Scroll"
+  },
+  {
+    "name": "Penta-Edged Sword",
+    "gold": 6500,
+    "achievement": true,
+    "recipe": "Broom Handle + Broadsword + Sacred Relic + 1,500g Scroll"
+  },
+  {
+    "name": "Prince's Knife",
+    "gold": 4975,
+    "achievement": true,
+    "recipe": "Falcon Blade + Mage Slayer + 750g Scroll"
+  },
+  {
+    "name": "Khanda",
+    "gold": 4600,
+    "achievement": true,
+    "recipe": "Phylactery + Crystalys (0g Scroll)"
+  },
+  {
+    "name": "Book of the Dead",
+    "gold": 6450,
+    "achievement": true,
+    "recipe": "Necronomicon (Level 3) + 1,250g Scroll"
+  },
+  {
+    "name": "Devil's Will",
+    "gold": 8500,
+    "achievement": true,
+    "recipe": "Dagon (Level 5) + 1,100g Scroll"
+  },
+  {
+    "name": "Vambrace",
+    "gold": 2000,
+    "achievement": true,
+    "recipe": "Bracer x2 OR Null Talisman x2 OR Wraith Band x2 + 990g Scroll"
+  },
+  {
+    "name": "Trident",
+    "gold": 7000,
+    "achievement": false,
+    "recipe": "Kaya + Sange + Yasha (or 2-sword pair + 3rd sword) + 1,000g Scroll"
+  },
+  {
+    "name": "Quickening Charm",
+    "gold": 2000,
+    "achievement": false,
+    "recipe": "Perseverance + 600g Scroll"
+  },
+  {
+    "name": "Enchanted Quiver",
+    "gold": 2700,
+    "achievement": false,
+    "recipe": "Broadsword + Staff of Wizardry + 700g Scroll"
+  },
+  {
+    "name": "Fairy's Trinket",
+    "gold": 850,
+    "achievement": false,
+    "recipe": "Fluffy Hat + Mantle of Intelligence + 460g Scroll"
+  },
+  {
+    "name": "Keen Optic",
+    "gold": 515,
+    "achievement": false,
+    "recipe": "Sage's Mask + Mantle of Intelligence + 200g Scroll"
+  },
+  {
+    "name": "Pelt of the Old Wolf",
+    "gold": 1700,
+    "achievement": false,
+    "recipe": "Wind Lace + Ring of Protection + Talisman of Evasion (0g Scroll)"
+  }
+]
