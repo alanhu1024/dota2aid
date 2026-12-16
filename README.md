@@ -37,6 +37,7 @@ Open companion reference sheets and verified recipe tables for **[Dota2Aid.com](
 - **Telegraph Act II Finale Quick Reference**: https://telegra.ph/Dota-2-Midway-of-Madness-Act-II-Finale-All-31-Antiques-22-Antique-Rule--Hero-Builds-12-16
 - **Steam Community Guide (Dota 2)**: https://steamcommunity.com/sharedfiles/filedetails/?id=3854323210
 - **Engineering Write-Up on DEV.to**: https://dev.to/alanhu1024/how-i-built-a-sub-second-dota-2-midway-of-madness-companion-with-astro-5-and-cloudflare-workers-4gi3
+- **Engineering Deep-Dive on Hashnode**: https://alanhu1024.hashnode.dev/building-a-sub-second-reverse-lookup-craft-optimizer-for-dota-2-midway-of-madness-with-astro-5-cloudflare-workers
 
 ---
 
